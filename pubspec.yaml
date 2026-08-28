@@ -1,0 +1,46 @@
+name: laza_app
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_svg: ^2.2.4
+<<<<<<< HEAD
+  provider: ^6.0.0
+  google_fonts: ^6.2.1
+  speech_to_text: ^7.0.0
+  permission_handler: ^11.3.1
+  shared_preferences: ^2.5.2
+  flutter_animate: ^4.5.2
+  flutter_local_notifications: ^17.2.2
+=======
+>>>>>>> 4d0746d (first)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+<<<<<<< HEAD
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/frame_2.svg"
+  adaptive_icon_background: "#9775FA"
+  adaptive_icon_foreground: "assets/icon/frame_2.svg"
+  min_sdk_android: 21
+=======
+>>>>>>> 4d0746d (first)
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/image/
+    - assets/icon/
+

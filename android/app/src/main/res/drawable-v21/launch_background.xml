@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Modify this file to customize your launch splash screen -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+<<<<<<< HEAD
+    <item android:drawable="@color/splash_color" />
+
+    <item
+        android:drawable="@drawable/ic_launcher_foreground"
+        android:gravity="center" />
+=======
+    <item android:drawable="?android:colorBackground" />
+
+    <!-- You can insert your own image assets here -->
+    <!-- <item>
+        <bitmap
+            android:gravity="center"
+            android:src="@mipmap/launch_image" />
+    </item> -->
+>>>>>>> 4d0746d (first)
+</layer-list>

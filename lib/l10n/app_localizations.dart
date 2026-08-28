@@ -1,0 +1,148 @@
+class AppLocalizations {
+  static const Map<String, Map<String, String>> translations = {
+    'en': {
+      'settings': 'Settings',
+      'notifications': 'Notifications',
+      'security': 'Security',
+      'language': 'Language',
+      'about': 'About Laza',
+      'hello': 'Hello',
+      'welcome_to_laza': 'Welcome to Laza.',
+      'search': 'Search...',
+      'choose_brand': 'Choose Brand',
+      'new_arrival': 'New Arrival',
+      'view_all': 'View All',
+      'home': 'Home',
+      'wishlist': 'Wishlist',
+      'bag': 'Bag',
+      'wallet': 'Wallet',
+      'logout': 'Logout',
+      'dark_mode': 'Dark Mode',
+      'account_info': 'Account Information',
+      'password': 'Password',
+      'order': 'Order',
+      'my_cards': 'My Cards',
+      'men': 'Men',
+      'women': 'Women',
+    },
+    'uz': {
+      'settings': 'Sozlamalar',
+      'notifications': 'Bildirishnomalar',
+      'security': 'Xavfsizlik',
+      'language': 'Til',
+      'about': 'Laza Haqida',
+      'hello': 'Assalomu alaykum',
+      'welcome_to_laza': 'Laza ilovasiga xush kelibsiz.',
+      'search': 'Qidirish...',
+      'choose_brand': 'Brendni tanlang',
+      'new_arrival': 'Yangi kelganlar',
+      'view_all': 'Hammasini ko\'rish',
+      'home': 'Asosiy',
+      'wishlist': 'Sevimlilar',
+      'bag': 'Savat',
+      'wallet': 'Hamyon',
+      'logout': 'Chiqish',
+      'dark_mode': 'Tungi rejim',
+      'account_info': 'Profil ma\'lumotlari',
+      'password': 'Parol',
+      'order': 'Buyurtmalar',
+      'my_cards': 'Mening kartalarim',
+      'men': 'Erkaklar',
+      'women': 'Ayollar',
+    },
+    'ru': {
+      'settings': 'Настройки',
+      'notifications': 'Уведомления',
+      'security': 'Безопасность',
+      'language': 'Язык',
+      'about': 'О Laza',
+      'hello': 'Привет',
+      'welcome_to_laza': 'Добро пожаловать в Laza.',
+      'search': 'Поиск...',
+      'choose_brand': 'Выберите бренд',
+      'new_arrival': 'Новинки',
+      'view_all': 'Посмотреть все',
+      'home': 'Главная',
+      'wishlist': 'Избранное',
+      'bag': 'Корзина',
+      'wallet': 'Кошелек',
+      'logout': 'Выйти',
+      'dark_mode': 'Темная тема',
+      'account_info': 'Информация об аккаунте',
+      'password': 'Пароль',
+      'order': 'Заказы',
+      'my_cards': 'Мои карты',
+      'men': 'Мужчины',
+      'women': 'Женщины',
+    },
+    'kk': {
+      'settings': 'Параметрлер',
+      'notifications': 'Ескертулер',
+      'security': 'Қауіпсіздік',
+      'language': 'Тіл',
+      'about': 'Laza туралы',
+      'hello': 'Сәлем',
+      'welcome_to_laza': 'Laza дүкеніне қош келдіңіз.',
+      'search': 'Іздеу...',
+      'choose_brand': 'Брендті таңдаңыз',
+      'new_arrival': 'Жаңа түсімдер',
+      'view_all': 'Барлығын көру',
+      'home': 'Басты бет',
+      'wishlist': 'Таңдаулылар',
+      'bag': 'Себет',
+      'wallet': 'Әмиян',
+      'logout': 'Шығу',
+      'dark_mode': 'Түнгі режим',
+      'account_info': 'Профиль мәліметтері',
+      'password': 'Құпия сөз',
+      'order': 'Тапсырыстар',
+      'my_cards': 'Менің карталарым',
+      'men': 'Ерлер',
+      'women': 'Әйелдер',
+    },
+    'tg': {
+      'settings': 'Танзимот',
+      'notifications': 'Огоҳиномаҳо',
+      'security': 'Амният',
+      'language': 'Забон',
+      'about': 'Дар бораи Laza',
+      'hello': 'Салом',
+      'welcome_to_laza': 'Ба мағозаи Laza хуш омадед.',
+      'search': 'Ҷустуҷӯ...',
+      'choose_brand': 'Интихоби бренд',
+      'new_arrival': 'Навъҳои нав',
+      'view_all': 'Дидани ҳама',
+      'home': 'Асосӣ',
+      'wishlist': 'Дӯстдоштаҳо',
+      'bag': 'Сабад',
+      'wallet': 'Ҳамён',
+      'logout': 'Баромад',
+      'dark_mode': 'Ҳолати шабона',
+      'account_info': 'Маълумоти профил',
+      'password': 'Рамз',
+      'order': 'Фармоишҳо',
+      'my_cards': 'Кортҳои ман',
+      'men': 'Мардон',
+      'women': 'Занон',
+    },
+  };
+
+  static String translate(String key, String languageCode) {
+    return translations[languageCode]?[key] ?? translations['en']?[key] ?? key;
+  }
+
+  static String getLanguageName(String languageCode) {
+    switch (languageCode) {
+      case 'uz':
+        return 'O\'zbekcha';
+      case 'ru':
+        return 'Русский';
+      case 'kk':
+        return 'Қазақша';
+      case 'tg':
+        return 'Тоҷикӣ';
+      default:
+        return 'English';
+    }
+  }
+}

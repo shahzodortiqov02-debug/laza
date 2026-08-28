@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Countries (local)</title>
+  <style>
+    body{font-family:Segoe UI,Arial,sans-serif;padding:20px}
+    label{display:block;margin-top:12px;font-weight:600}
+    select,input{width:320px;padding:10px;border-radius:8px;border:1px solid #eee;background:#fafafa}
+  </style>
+</head>
+<body>
+  <h2>Form with local country list</h2>
+  <label>Name</label>
+  <input id="name" placeholder="Mrh Raju" />
+
+  <label>Country</label>
+  <select id="country"></select>
+
+  <label>City</label>
+  <select id="city" disabled>
+    <option>Cities not included in this file</option>
+  </select>
+
+  <script>
+    // List of countries (client-side). No server required.
+    const countries = [
+      "Afghanistan","Albania","Algeria","Andorra","Angola","Antigua and Barbuda","Argentina","Armenia","Australia","Austria","Azerbaijan",
+      "Bahamas","Bahrain","Bangladesh","Barbados","Belarus","Belgium","Belize","Benin","Bhutan","Bolivia","Bosnia and Herzegovina","Botswana","Brazil","Brunei","Bulgaria","Burkina Faso","Burundi",
+      "Cabo Verde","Cambodia","Cameroon","Canada","Central African Republic","Chad","Chile","China","Colombia","Comoros","Congo (Brazzaville)","Costa Rica","Côte d'Ivoire","Croatia","Cuba","Cyprus","Czechia",
+      "Democratic Republic of the Congo","Denmark","Djibouti","Dominica","Dominican Republic","Ecuador","Egypt","El Salvador","Equatorial Guinea","Eritrea","Estonia","Eswatini","Ethiopia",
+      "Fiji","Finland","France",
+      "Gabon","Gambia","Georgia","Germany","Ghana","Greece","Grenada","Guatemala","Guinea","Guinea-Bissau","Guyana",
+      "Haiti","Honduras","Hungary",
+      "Iceland","India","Indonesia","Iran","Iraq","Ireland","Israel","Italy",
+      "Jamaica","Japan","Jordan",
+      "Kazakhstan","Kenya","Kiribati","Kuwait","Kyrgyzstan",
+      "Laos","Latvia","Lebanon","Lesotho","Liberia","Libya","Liechtenstein","Lithuania","Luxembourg",
+      "Madagascar","Malawi","Malaysia","Maldives","Mali","Malta","Marshall Islands","Mauritania","Mauritius","Mexico","Micronesia","Moldova","Monaco","Mongolia","Montenegro","Morocco","Mozambique","Myanmar",
+      "Namibia","Nauru","Nepal","Netherlands","New Zealand","Nicaragua","Niger","Nigeria","North Korea","North Macedonia","Norway",
+      "Oman",
+      "Pakistan","Palau","Panama","Papua New Guinea","Paraguay","Peru","Philippines","Poland","Portugal",
+      "Qatar",
+      "Romania","Russia","Rwanda",
+      "Saint Kitts and Nevis","Saint Lucia","Saint Vincent and the Grenadines","Samoa","San Marino","Sao Tome and Principe","Saudi Arabia","Senegal","Serbia","Seychelles","Sierra Leone","Singapore","Slovakia","Slovenia","Solomon Islands","Somalia","South Africa","South Korea","South Sudan","Spain","Sri Lanka","Sudan","Suriname","Sweden","Switzerland","Syria",
+      "Taiwan","Tajikistan","Tanzania","Thailand","Togo","Tonga","Trinidad and Tobago","Tunisia","Turkey","Turkmenistan","Tuvalu",
+      "Uganda","Ukraine","United Arab Emirates","United Kingdom","United States","Uruguay","Uzbekistan",
+      "Vanuatu","Vatican City","Venezuela","Vietnam",
+      "Yemen","Zambia","Zimbabwe"
+    ];
+
+    const countrySel = document.getElementById('country');
+
+    function populateCountries(){
+      countrySel.innerHTML = '<option value="">— select country —</option>';
+      countries.forEach(c => {
+        const opt = document.createElement('option');
+        opt.value = c; opt.textContent = c;
+        countrySel.appendChild(opt);
+      });
+    }
+
+    // init on load
+    populateCountries();
+
+    // Note: city select is disabled because full city lists are not included.
+    // If you later want a small sample of cities for a country, update the
+    // "citiesByCountry" object below and enable populateCities(country).
+    /* Example:
+    const citiesByCountry = { "Bangladesh": ["Dhaka","Sylhet"], ... };
+    function populateCities(country){ ... }
+    countrySel.addEventListener('change', e => populateCities(e.target.value));
+    */
+  </script>
+</body>
+</html>
